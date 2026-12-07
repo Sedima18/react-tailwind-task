@@ -1,16 +1,84 @@
-# React + Vite
+# React Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal portfolio website built using **React** and **Tailwind CSS**. This project was created as part of a task to practise building a React application from scratch and configuring Tailwind CSS.
 
-Currently, two official plugins are available:
+## 🚀 Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React
+- JavaScript
+- Tailwind CSS
+- Vite
+- HTML
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive navigation bar
+- Hero section introducing the developer
+- About section
+- Skills section
+- Projects section
+- Contact section
+- Modern styling using Tailwind CSS
 
-## Expanding the Oxlint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+react-tailwind-task/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── About.jsx
+│   │   ├── Contact.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── Projects.jsx
+│   │   └── Skills.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## ⚙️ Installation and Setup
+
+To run this project locally:
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Sedima18/react-tailwind-task.git
+```
+
+2. Navigate into the project folder:
+
+```bash
+cd react-tailwind-task
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL provided in your terminal.
+
+## 🎯 Project Goal
+
+The goal of this project was to create a React application from scratch, install and configure Tailwind CSS, and practise building reusable components while applying modern styling techniques.
+
+## 👩‍💻 Developer
+
+**Sedima Mohale**
+
+GitHub: [Sedima18](https://github.com/Sedima18)
